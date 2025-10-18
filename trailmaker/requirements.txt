@@ -1,0 +1,9 @@
+pillow
+pillow-heif
+piexif
+pandas
+numpy
+matplotlib
+imageio[ffmpeg]
+requests
+scipy
